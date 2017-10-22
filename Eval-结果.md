@@ -10,3 +10,4 @@
 | ShowAndTell (finetune with decay) | 840000 | 0.472 | 1.396 | 0.374 | 0.639 | 从 420000 开始 finetune, 学习率接续训练时学习率继续 decay |
 | ShowAndTell (from scratch) | 420000  | 0.528 | 1.589 | 0.394 | 0.667 | 载入 Inception 后就开始按照原定学习率和 decay 训练整个网络 |
 | ShowAndTell_DA | 361163 | 0.413 | 1.191 | 0.351 | 0.603 |  |
+| ShowAttentionTell | 213915 | 0.456 | 1.273 | 0.359 | 0.621 | 训练同原基线程序 |

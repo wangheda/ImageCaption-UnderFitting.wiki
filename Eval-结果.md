@@ -1,6 +1,11 @@
 # Evaluation 结果
 
-|  model(config) | step | BLEU_4 | CIDEr | METEOR | ROUGE_L | note |
+> B4 = BLEU_4  
+> C = CIDEr  
+> M = METEOR  
+> R = ROUGE_L  
+
+|  model(config) | step | B4 | C | M | R | note |
 |:--------|:-----:|------:|------:|-------:|--------:|:-------|
 | ShowAndTell (train) | 193009 | 0.410 | 1.142 | 0.349 | 0.599 | 原基线程序 |
 | ShowAndTell (train) | 387562 | 0.417 | 1.198 | 0.350 | 0.604 | 原基线程序 |

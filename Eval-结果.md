@@ -11,6 +11,5 @@
 | ShowAndTell (from scratch) | 420000  | 0.528 | 1.589 | 0.394 | 0.667 | 载入 Inception 后就开始按照原定学习率和 decay 训练整个网络 |
 | ShowAndTell Data Augmentation | 361163 | 0.413 | 1.191 | 0.351 | 0.603 |  |
 | ShowAttendTell | 415284 | 0.513 | 1.521 | 0.384 | 0.657 | 同scratch训练, word embedding为随机初始化常数 |   
-|  model(config) | step | BLEU_4 | CIDEr | METEOR | ROUGE_L | note |
 | ShowAndTell Advanced (Visual Attention, finetune with decay) | 580699 | 0.565 | 1.763 | 0.408 | 0.684 | 从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6 |
 | ShowAndTell (finetune with decay) | 581226 | 0.535 | 1.643 | 0.397 | 0.672 | 从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6 |

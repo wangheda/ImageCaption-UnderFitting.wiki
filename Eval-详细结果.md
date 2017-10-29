@@ -176,3 +176,89 @@
 
 	==> show_and_tell_in_graph_model_fromscratch/model.ckpt-600000.eval/out.eval <==
 	{'CIDEr': 1.5980188565920066, 'Bleu_4': 0.5289895127687209, 'Bleu_3': 0.611844313142776, 'Bleu_2': 0.707126232610811, 'Bleu_1': 0.8131766502402112, 'ROUGE_L': 0.6682375639770054, 'METEOR': 0.39575849017610204, 'error': 0}
+
+### <a name="show_and_tell_in_graph_model_2_finetune_with_decay"></a> ShowAndTell (finetune with decay) initlr=1.0, decay=0.6
+
+从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-106873.eval/out.eval <==
+	{'CIDEr': 0.32511353751400879, 'Bleu_4': 0.19550129946507885, 'Bleu_3': 0.26839767565078887, 'Bleu_2': 0.3807847268133579, 'Bleu_1': 0.5500238593663177, 'ROUGE_L': 0.45853629071455715, 'METEOR': 0.24590772196381785, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-121762.eval/out.eval <==
+	{'CIDEr': 0.95299403932311366, 'Bleu_4': 0.36804441136801225, 'Bleu_3': 0.45159093305189074, 'Bleu_2': 0.5588824539203606, 'Bleu_1': 0.6928004279087991, 'ROUGE_L': 0.57223843641116701, 'METEOR': 0.3282977598160312, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-140489.eval/out.eval <==
+	{'CIDEr': 1.103352458741111, 'Bleu_4': 0.4117366694391421, 'Bleu_3': 0.4948590829767174, 'Bleu_2': 0.5977612258277284, 'Bleu_1': 0.7217375712442279, 'ROUGE_L': 0.59695710871312613, 'METEOR': 0.342779185069633, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-160510.eval/out.eval <==
+	{'CIDEr': 1.1801625020723858, 'Bleu_4': 0.42406134449060223, 'Bleu_3': 0.5082284321026956, 'Bleu_2': 0.6114982071513314, 'Bleu_1': 0.7353549024765538, 'ROUGE_L': 0.60542627540687799, 'METEOR': 0.3505584059543969, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-180580.eval/out.eval <==
+	{'CIDEr': 1.3063108004488873, 'Bleu_4': 0.45177643436417814, 'Bleu_3': 0.5362218297065589, 'Bleu_2': 0.6382959423279518, 'Bleu_1': 0.7576369725494413, 'ROUGE_L': 0.62334666586619547, 'METEOR': 0.36272834092068496, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-200785.eval/out.eval <==
+	{'CIDEr': 1.3063432388123288, 'Bleu_4': 0.46220687261066395, 'Bleu_3': 0.5459800569779543, 'Bleu_2': 0.6459207535268351, 'Bleu_1': 0.7622475838634256, 'ROUGE_L': 0.62787578795465782, 'METEOR': 0.36380908707142123, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-220008.eval/out.eval <==
+	{'CIDEr': 1.2874743817264114, 'Bleu_4': 0.4576932683311985, 'Bleu_3': 0.5417310313349633, 'Bleu_2': 0.6416629265726063, 'Bleu_1': 0.7568192295026063, 'ROUGE_L': 0.62478433731783301, 'METEOR': 0.3641465996437879, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-241225.eval/out.eval <==
+	{'CIDEr': 1.4375992378219915, 'Bleu_4': 0.4923698174795924, 'Bleu_3': 0.5765554022647517, 'Bleu_2': 0.6751874683716665, 'Bleu_1': 0.7869822959076449, 'ROUGE_L': 0.64759853165217807, 'METEOR': 0.379829230964296, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-261543.eval/out.eval <==
+	{'CIDEr': 1.3830125249495138, 'Bleu_4': 0.4781970338022269, 'Bleu_3': 0.5626502930891671, 'Bleu_2': 0.6622063559965793, 'Bleu_1': 0.7760982642051893, 'ROUGE_L': 0.63801651566360884, 'METEOR': 0.3738501335575981, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-281860.eval/out.eval <==
+	{'CIDEr': 1.5094354492116675, 'Bleu_4': 0.5078631752380262, 'Bleu_3': 0.5915093659350403, 'Bleu_2': 0.6887545653955427, 'Bleu_1': 0.7973579659304907, 'ROUGE_L': 0.65627510097693376, 'METEOR': 0.38580778180499264, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-300231.eval/out.eval <==
+	{'CIDEr': 1.514061736678094, 'Bleu_4': 0.5112664749483562, 'Bleu_3': 0.5939614415533407, 'Bleu_2': 0.6892783796552296, 'Bleu_1': 0.796992541959445, 'ROUGE_L': 0.65522942045743127, 'METEOR': 0.38539110492895556, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-320531.eval/out.eval <==
+	{'CIDEr': 1.5179648582064178, 'Bleu_4': 0.509460877599408, 'Bleu_3': 0.5928278366250058, 'Bleu_2': 0.6899674042714838, 'Bleu_1': 0.7991205393450207, 'ROUGE_L': 0.65636963289163242, 'METEOR': 0.38722630131553504, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-341796.eval/out.eval <==
+	{'CIDEr': 1.5666121007193334, 'Bleu_4': 0.5211015674068172, 'Bleu_3': 0.6041033521542714, 'Bleu_2': 0.7002474150185715, 'Bleu_1': 0.8072336968627898, 'ROUGE_L': 0.66404023914532717, 'METEOR': 0.39120001848392066, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-360166.eval/out.eval <==
+	{'CIDEr': 1.5671540550214342, 'Bleu_4': 0.5212441404330777, 'Bleu_3': 0.603707941220881, 'Bleu_2': 0.6988419563322945, 'Bleu_1': 0.8047148582080773, 'ROUGE_L': 0.6630503889170245, 'METEOR': 0.39071358062725337, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-380477.eval/out.eval <==
+	{'CIDEr': 1.5725618951906055, 'Bleu_4': 0.5219909413821956, 'Bleu_3': 0.604865528235645, 'Bleu_2': 0.7001285736998104, 'Bleu_1': 0.8062876411483267, 'ROUGE_L': 0.6631991881793603, 'METEOR': 0.39245977853771413, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-400772.eval/out.eval <==
+	{'CIDEr': 1.5984923369877089, 'Bleu_4': 0.5275781367277224, 'Bleu_3': 0.6104406259015576, 'Bleu_2': 0.7058949181486549, 'Bleu_1': 0.8111618049023294, 'ROUGE_L': 0.66740703292301429, 'METEOR': 0.39437007112252076, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-420934.eval/out.eval <==
+	{'CIDEr': 1.6073169297602536, 'Bleu_4': 0.5293860735361849, 'Bleu_3': 0.6124605716732373, 'Bleu_2': 0.7083181920994095, 'Bleu_1': 0.8145835065428608, 'ROUGE_L': 0.66875420700173471, 'METEOR': 0.39573725502919904, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-441225.eval/out.eval <==
+	{'CIDEr': 1.5989730811308211, 'Bleu_4': 0.5283665952546275, 'Bleu_3': 0.6112911475902254, 'Bleu_2': 0.7067977790628813, 'Bleu_1': 0.812226608990511, 'ROUGE_L': 0.66720046088867713, 'METEOR': 0.3946986297198543, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-461539.eval/out.eval <==
+	{'CIDEr': 1.6207502774222906, 'Bleu_4': 0.5329529851202248, 'Bleu_3': 0.6155443144505556, 'Bleu_2': 0.7102716503198047, 'Bleu_1': 0.81480584921982, 'ROUGE_L': 0.67038167094180046, 'METEOR': 0.3958955209623072, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-481850.eval/out.eval <==
+	{'CIDEr': 1.6220932628553564, 'Bleu_4': 0.5332528005962948, 'Bleu_3': 0.6159651626837868, 'Bleu_2': 0.711027488387376, 'Bleu_1': 0.8157567096317635, 'ROUGE_L': 0.67045125558581498, 'METEOR': 0.39634855719510226, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-500219.eval/out.eval <==
+	{'CIDEr': 1.6296409666692131, 'Bleu_4': 0.5341578506336521, 'Bleu_3': 0.6166639267579699, 'Bleu_2': 0.7114035438994976, 'Bleu_1': 0.8158760161418298, 'ROUGE_L': 0.67062350269446314, 'METEOR': 0.3962304762997709, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-520432.eval/out.eval <==
+	{'CIDEr': 1.6284513724086742, 'Bleu_4': 0.5336832692321192, 'Bleu_3': 0.6162551765348917, 'Bleu_2': 0.7109769337178518, 'Bleu_1': 0.815563376969786, 'ROUGE_L': 0.67100739199027226, 'METEOR': 0.3968390690703577, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-540700.eval/out.eval <==
+	{'CIDEr': 1.6337562127146341, 'Bleu_4': 0.5354459427744948, 'Bleu_3': 0.6181579337787473, 'Bleu_2': 0.712813105753542, 'Bleu_1': 0.8169365454699146, 'ROUGE_L': 0.67111965900600601, 'METEOR': 0.39741106191375775, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-560964.eval/out.eval <==
+	{'CIDEr': 1.6376889675320123, 'Bleu_4': 0.5359547571027581, 'Bleu_3': 0.6182530628961853, 'Bleu_2': 0.7126608602588347, 'Bleu_1': 0.8166296866280583, 'ROUGE_L': 0.6718043647685239, 'METEOR': 0.39736017845162325, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-581226.eval/out.eval <==
+	{'CIDEr': 1.643282305345962, 'Bleu_4': 0.5353661394771997, 'Bleu_3': 0.617985098987466, 'Bleu_2': 0.7126991368469408, 'Bleu_1': 0.8170435021098659, 'ROUGE_L': 0.67223713017107978, 'METEOR': 0.39765803998045507, 'error': 0}
+
+	==> show_and_tell_in_graph_model_2_finetune_with_decay/model.ckpt-600000.eval/out.eval <==
+	{'CIDEr': 1.6363068908057421, 'Bleu_4': 0.5351827605620687, 'Bleu_3': 0.6177586501079261, 'Bleu_2': 0.7123746957004807, 'Bleu_1': 0.8168690889324185, 'ROUGE_L': 0.67092788453698926, 'METEOR': 0.39783393315047, 'error': 0}
+
+### <a name="show_and_tell_in_graph_model_3_finetune_with_decay"></a> ShowAndTell (finetune with decay) initlr=2.0, decay=0.5
+
+从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=2.0, decay=0.5

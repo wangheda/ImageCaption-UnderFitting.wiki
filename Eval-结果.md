@@ -14,10 +14,10 @@
 | ShowAndTell (lr=0.001 finetune) | 840000 | 0.453 | 1.334 | 0.367 | 0.628 | 从 420000 开始 finetune |
 | ShowAndTell (finetune with decay) | 840000 | 0.472 | 1.396 | 0.374 | 0.639 | 从 420000 开始 finetune, 学习率接续训练时学习率继续 decay |
 | ShowAndTell (from scratch) | 420000  | 0.528 | 1.589 | 0.394 | 0.667 | 载入 Inception 后就开始按照原定学习率和 decay 训练整个网络 |
-| ShowAndTell (from scratch) | 580411  | 0.530 | 1.601 | 0.395 | 0.668 | 载入 Inception 后就开始按照原定学习率和 decay 训练整个网络 |
+| [ShowAndTell (from scratch)](https://github.com/wangheda/ImageCaption-xqx/wiki/Eval-详细结果#show_and_tell_in_graph_model_fromscratch) | 580411  | 0.530 | 1.601 | 0.395 | 0.668 | 载入 Inception 后就开始按照原定学习率和 decay 训练整个网络 |
 | ShowAndTell Data Augmentation | 361163 | 0.413 | 1.191 | 0.351 | 0.603 |  |
 | ShowAttendTell | 415284 | 0.513 | 1.521 | 0.384 | 0.657 | 同scratch训练, word embedding为随机初始化常数 |   
-| ShowAndTell Advanced (Visual Attention, finetune with decay) | 580699 | 0.565 | 1.763 | 0.408 | 0.684 | 从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6 |
+| [ShowAndTell Advanced (Visual Attention, finetune with decay)](https://github.com/wangheda/ImageCaption-xqx/wiki/Eval-详细结果#show_and_tell_advanced_model_attention_finetune_with_decay) | 580699 | 0.565 | 1.763 | 0.408 | 0.684 | 从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6 |
 | ShowAndTell (finetune with decay) | 581226 | 0.535 | 1.643 | 0.397 | 0.672 | 从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6 |
 | ShowAndTell (finetune with decay) | 600000 | 0.514 | 1.545 | 0.390 | 0.661 | 从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=2.0, decay=0.5 |
 | ShowAndTell Advanced (Scheduled Sampling, finetune with decay) | 581226 | 0.536 | 1.639 |  0.398 | 0.674 | 从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6, linear sample rate (train 0 -> 0.25, finetune 0 -> 0.5) |

@@ -341,3 +341,96 @@
 
 	==> show_and_tell_in_graph_model_3_finetune_with_decay/model.ckpt-600000.eval/out.eval <==
 	{'CIDEr': 1.5454255724593597, 'Bleu_4': 0.5146543713639896, 'Bleu_3': 0.5984360426329598, 'Bleu_2': 0.6955330877002908, 'Bleu_1': 0.8043540592073236, 'ROUGE_L': 0.66186077170292823, 'METEOR': 0.3901790637544266, 'error': 0}
+
+### <a name=" show_and_tell_in_graph_model_4_finetune_with_decay"></a> ShowAndTell (finetune with decay)
+
+从 105000 开始 finetune， initlr=1.0, decay=0.9, every_epochs=2.0
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-106482.eval/out.eval <==
+	{'CIDEr': 0.40871684736857472, 'Bleu_4': 0.21272582097060522, 'Bleu_3': 0.2840776826003769, 'Bleu_2': 0.39429070109850634, 'Bleu_1': 0.5605567572576272, 'ROUGE_L': 0.45
+	895375684935158, 'METEOR': 0.25052961496749176, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-121014.eval/out.eval <==
+	{'CIDEr': 0.88862756114194752, 'Bleu_4': 0.35718457037837853, 'Bleu_3': 0.4409785902092341, 'Bleu_2': 0.548009554199005, 'Bleu_1': 0.6851289444746748, 'ROUGE_L': 0.5616
+	1325990849609, 'METEOR': 0.31888682798725343, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-140271.eval/out.eval <==
+	{'CIDEr': 1.0971707150698358, 'Bleu_4': 0.40649034086407027, 'Bleu_3': 0.4900052381990188, 'Bleu_2': 0.5931829756936368, 'Bleu_1': 0.720690173758966, 'ROUGE_L': 0.59606
+	358537314219, 'METEOR': 0.34225499809462023, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-160127.eval/out.eval <==
+	{'CIDEr': 1.062417035785918, 'Bleu_4': 0.39254865125327687, 'Bleu_3': 0.4766121909710349, 'Bleu_2': 0.5813063167424958, 'Bleu_1': 0.709719830302078, 'ROUGE_L': 0.585395
+	99200398618, 'METEOR': 0.337571740118561, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-180831.eval/out.eval <==
+	{'CIDEr': 1.1920010254610296, 'Bleu_4': 0.42960906020900835, 'Bleu_3': 0.5127691818196729, 'Bleu_2': 0.6135373700516862, 'Bleu_1': 0.7326590033071869, 'ROUGE_L': 0.6072
+	3100353232562, 'METEOR': 0.35258132675398923, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-200718.eval/out.eval <==
+	{'CIDEr': 1.3416243946955986, 'Bleu_4': 0.4713689765629563, 'Bleu_3': 0.5546557550942366, 'Bleu_2': 0.6528832593823296, 'Bleu_1': 0.7659463960192248, 'ROUGE_L': 0.63266
+	715697378995, 'METEOR': 0.3679545148451162, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-221502.eval/out.eval <==
+	{'CIDEr': 1.3423972622763736, 'Bleu_4': 0.4669544876487772, 'Bleu_3': 0.5501227341603667, 'Bleu_2': 0.6487319310015653, 'Bleu_1': 0.7647441093601481, 'ROUGE_L': 0.63291
+	255692365433, 'METEOR': 0.36727066538915787, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-240593.eval/out.eval <==
+	{'CIDEr': 1.4101533454724695, 'Bleu_4': 0.4819815349485115, 'Bleu_3': 0.565548743051791, 'Bleu_2': 0.6636829617126633, 'Bleu_1': 0.7766145211634323, 'ROUGE_L': 0.640421
+	31920347312, 'METEOR': 0.3724362661865993, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-260459.eval/out.eval <==
+	{'CIDEr': 1.4207544602128646, 'Bleu_4': 0.4885103325080523, 'Bleu_3': 0.5705786653996692, 'Bleu_2': 0.6667997929349436, 'Bleu_1': 0.7763390523424194, 'ROUGE_L': 0.64071
+	262555288555, 'METEOR': 0.37390658231305895, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-281131.eval/out.eval <==
+	{'CIDEr': 1.4917682191502983, 'Bleu_4': 0.5018078678318141, 'Bleu_3': 0.5846347796925463, 'Bleu_2': 0.6817391687090015, 'Bleu_1': 0.7911927351802898, 'ROUGE_L': 0.65107
+	842563132812, 'METEOR': 0.38101101628511713, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-300153.eval/out.eval <==
+	{'CIDEr': 1.486253599980357, 'Bleu_4': 0.5039510632590413, 'Bleu_3': 0.5870441879488093, 'Bleu_2': 0.6837529546946015, 'Bleu_1': 0.7932058795408301, 'ROUGE_L': 0.651925
+	05032404602, 'METEOR': 0.38269141386302147, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-320016.eval/out.eval <==
+	{'CIDEr': 1.519828774917394, 'Bleu_4': 0.5078555292134204, 'Bleu_3': 0.589758529497995, 'Bleu_2': 0.6853832378262579, 'Bleu_1': 0.7918782159498499, 'ROUGE_L': 0.65230554408794417, 'METEOR': 0.38336279904831777, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-340694.eval/out.eval <==
+	{'CIDEr': 1.5312033210615867, 'Bleu_4': 0.5123199299529585, 'Bleu_3': 0.5949926208980053, 'Bleu_2': 0.690537391431985, 'Bleu_1': 0.7967425467522148, 'ROUGE_L': 0.65627946704403628, 'METEOR': 0.38507849932956995, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-360516.eval/out.eval <==
+	{'CIDEr': 1.5312291774276383, 'Bleu_4': 0.515815316994766, 'Bleu_3': 0.5977719731744809, 'Bleu_2': 0.6925764267947295, 'Bleu_1': 0.7994446128741132, 'ROUGE_L': 0.65709736606228819, 'METEOR': 0.386535546001232, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-381091.eval/out.eval <==
+	{'CIDEr': 1.5808962397758237, 'Bleu_4': 0.5216849009886566, 'Bleu_3': 0.6042544042015333, 'Bleu_2': 0.6994521445670683, 'Bleu_1': 0.80537224855512, 'ROUGE_L': 0.66217623890891486, 'METEOR': 0.3913442006951405, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-400062.eval/out.eval <==
+	{'CIDEr': 1.5510512495458975, 'Bleu_4': 0.5186848602931114, 'Bleu_3': 0.6004799899392248, 'Bleu_2': 0.6949033837819719, 'Bleu_1': 0.8006360164669823, 'ROUGE_L': 0.65776339362077718, 'METEOR': 0.3864610079985209, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-420076.eval/out.eval <==
+	{'CIDEr': 1.5869365783180849, 'Bleu_4': 0.528101839107245, 'Bleu_3': 0.6100216453777237, 'Bleu_2': 0.7036553288160068, 'Bleu_1': 0.8070417198084182, 'ROUGE_L': 0.66492118046624926, 'METEOR': 0.3921088792450608, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-440780.eval/out.eval <==
+	{'CIDEr': 1.6280212773961786, 'Bleu_4': 0.5335082599629604, 'Bleu_3': 0.6154751470923349, 'Bleu_2': 0.7095130113580913, 'Bleu_1': 0.8132164996143224, 'ROUGE_L': 0.6688314711912865, 'METEOR': 0.3946126877996813, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-460725.eval/out.eval <==
+	{'CIDEr': 1.6333717300978943, 'Bleu_4': 0.5313513244352774, 'Bleu_3': 0.613471911312142, 'Bleu_2': 0.7077285369727359, 'Bleu_1': 0.8120190526667842, 'ROUGE_L': 0.66780052301104098, 'METEOR': 0.3948245394481986, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-481578.eval/out.eval <==
+	{'CIDEr': 1.6447929124264604, 'Bleu_4': 0.5373653739944227, 'Bleu_3': 0.619695720449391, 'Bleu_2': 0.7136187408034167, 'Bleu_1': 0.8168279737156258, 'ROUGE_L': 0.6721839977220766, 'METEOR': 0.39754696880083135, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-500720.eval/out.eval <==
+	{'CIDEr': 1.6289469612051779, 'Bleu_4': 0.533536772028828, 'Bleu_3': 0.6161836278544074, 'Bleu_2': 0.7108027045370062, 'Bleu_1': 0.8151307847456868, 'ROUGE_L': 0.66926190314535439, 'METEOR': 0.39613893719292476, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-520680.eval/out.eval <==
+	{'CIDEr': 1.6494577621712048, 'Bleu_4': 0.5384814140177898, 'Bleu_3': 0.6209943803308475, 'Bleu_2': 0.7156546674947021, 'Bleu_1': 0.8196790041172591, 'ROUGE_L': 0.67332050425239964, 'METEOR': 0.3987993980368527, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-540662.eval/out.eval <==
+	{'CIDEr': 1.6344171448147853, 'Bleu_4': 0.5357269790667725, 'Bleu_3': 0.6181170296265958, 'Bleu_2': 0.7125356173667896, 'Bleu_1': 0.8165422070185717, 'ROUGE_L': 0.67045830467574097, 'METEOR': 0.3973751354056789, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-560514.eval/out.eval <==
+	{'CIDEr': 1.6542377484486079, 'Bleu_4': 0.5380688502082993, 'Bleu_3': 0.6200358718536387, 'Bleu_2': 0.7139240571894261, 'Bleu_1': 0.8176208430688788, 'ROUGE_L': 0.67184904758997277, 'METEOR': 0.3981874789649363, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-581181.eval/out.eval <==
+	{'CIDEr': 1.6629519631382192, 'Bleu_4': 0.5410477200091387, 'Bleu_3': 0.6229390401914344, 'Bleu_2': 0.7167922683443948, 'Bleu_1': 0.8204793106637304, 'ROUGE_L': 0.67402881483833033, 'METEOR': 0.39929058162114167, 'error': 0}
+
+	==> show_and_tell_in_graph_model_4_finetune_with_decay/model.ckpt-600000.eval/out.eval <==
+	{'CIDEr': 1.6566025142895853, 'Bleu_4': 0.5411917258447477, 'Bleu_3': 0.6232052659701651, 'Bleu_2': 0.7168969941221279, 'Bleu_1': 0.819915430008249, 'ROUGE_L': 0.67329321079374715, 'METEOR': 0.39892628814006054, 'error': 0}

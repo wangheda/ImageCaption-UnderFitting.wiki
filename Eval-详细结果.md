@@ -605,7 +605,7 @@
 
 ### <a name="semantic_attention_model"></a> SemanticAttention initlr=1.0, decay=0.6
 
-先只训练attribute loss，从180973 开始，训练caption loss + attribute loss, 训练参数包括inception，这时学习率为1.0，decay=0.6
+先只训练attribute loss，从180973 开始，训练caption loss + attribute loss, 训练参数包括inception，initlr=4.6，decay=0.6，使得在一起训练时的学习率大概为1.0左右
 
 	==> model.ckpt-180973.eval/out.eval <==
 	{'CIDEr': 5.3409963700966409e-05, 'Bleu_4': 5.292560229965432e-13, 'Bleu_3': 4.0014719043192063e-10, 'Bleu_2': 0.00023289618658778744, 'Bleu_1': 0.0029716239693351318, 'ROUGE_L': 0.0044380373164886414, 'METEOR': 0.021898785989307692, 'error': 0}

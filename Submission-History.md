@@ -8,7 +8,7 @@
 | 4 | show_and_tell finetune\* | 840000 | 6.57731 | 0.59671 | 1.37921 | 0.36678 | 0.62941 |
 | 5 | show_and_tell finetune\*\* | 840000 | 6.52121 | 0.61224 | 1.44411 | 0.37362 | 0.63947 |
 | 6 | show_and_tell advanced\*\*\* (Visual Attention, finetune with decay) | 580699 | 6.14249 | 0.68483 | 1.79038 | 0.40753 | 0.6829 |
-| 6 | show_and_tell advanced_da\*\*\* (Visual Attention, finetune with decay, data augmentation) | 640713 | 6.67553 | 0.69240 | 1.83234 | 0.41117 | 0.68795 |
+| 7 | show_and_tell advanced_da\*\*\* (Visual Attention, finetune with decay, data augmentation) | 640713 | 6.67553 | 0.69240 | 1.83234 | 0.41117 | 0.68795 |
 
 \* 这是 ShowAndTellInGraphModel 的结果，finetune 时学习率调大到 0.001  
 \*\* 这是 ShowAndTellInGraphModel 的结果，finetune 时学习率接续训练时的学习率开始 decay  

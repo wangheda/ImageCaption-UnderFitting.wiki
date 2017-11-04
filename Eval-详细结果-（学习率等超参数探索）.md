@@ -56,6 +56,7 @@ the rest of the results are not ready yet (x40)
 
 | epoch | Bleu_4 | CIDEr | METEOR | ROUGE_L |
 |:------|-------:|------:|-------:|--------:|
+| 581573 | 0.5664 | 1.7552 | 0.4082 | 0.6852 |
 | 600000 | 0.5638 | 1.7527 | 0.4085 | 0.6844 |
 
 the rest of the results are not ready yet (leaderGPUx4)

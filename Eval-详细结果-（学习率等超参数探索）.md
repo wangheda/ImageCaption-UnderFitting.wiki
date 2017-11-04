@@ -1,5 +1,3 @@
-# Eval 详细结果 （Visual Attention 的超参数探索）
-
 ## 实验目的
 
 探索不同的 initial_learning_rate, decay, 和 num_epochs_per_decay 的组合关系对于结果的影响

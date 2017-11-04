@@ -4,6 +4,13 @@
 
 为了将多个系统生成的 caption 进行融合，利用多系统的多样性，从候选项中选择出最佳的 caption 作为最终输出。
 
+根据在 5 个模型和一半的 VALIDATE 集合（见下文数据处理方式）上的测试， Oracle 的预测性能为：
+
+> Bleu_4:  0.7168
+> CIDEr:   2.4049
+> METEOR:  0.4774
+> ROUGE_L: 0.7898
+
 # 系统结构
 
 系统由 image_model, text_model, match_model 组成。

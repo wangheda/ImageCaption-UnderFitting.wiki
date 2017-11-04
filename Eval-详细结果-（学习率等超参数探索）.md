@@ -47,10 +47,16 @@
 | 400842 | 0.5586 | 1.7300 | 0.4063 | 0.6816 |
 | 421337 | 0.5609 | 1.7243 | 0.4064 | 0.6823 |
 | 440891 | 0.5593 | 1.7246 | 0.4071 | 0.6810 |
+| 460807 | 0.5617 | 1.7241 | 0.4077 | 0.6820 |
+| 480411 | 0.5613 | 1.7319 | 0.4080 | 0.6833 |
 
 the rest of the results are not ready yet (x40)
 
 ### init_lr is 1.0 and decay 0.66 per 8.0 epochs
+
+| epoch | Bleu_4 | CIDEr | METEOR | ROUGE_L |
+|:------|-------:|------:|-------:|--------:|
+| 600000 | 0.5638 | 1.7527 | 0.4085 | 0.6844 |
 
 the rest of the results are not ready yet (leaderGPUx4)
 
@@ -97,5 +103,10 @@ the rest of the results are not ready yet (leaderGPUx4)
 | 600000 | 0.5555 | 1.6996 | 0.4036 | 0.6790 |
 
 ### init_lr is 2.0 and decay 0.9 per 2.0 epochs
+
+| epoch | Bleu_4 | CIDEr | METEOR | ROUGE_L |
+|:------|-------:|------:|-------:|--------:|
+| 581773 | 0.5546 | 1.7018 | 0.4043 | 0.6792 |
+| 600000 | 0.5539 | 1.6982 | 0.4043 | 0.6780 |
 
 the rest of the results are not ready yet (leaderGPUx4)

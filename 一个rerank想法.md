@@ -22,7 +22,7 @@
 * 如果是测试阶段，直接输出得分最高的caption（结束）
 * 如果是训练阶段：
 1. 选择gt_scores得分最高caption作为good_caption （这里也可以选择ground truth caption作为good caption，但是不一定好）
-2. 选择模型输出score得分最高的caption作为 candidate_caption
+2. 选择模型输出score得分最高的caption作为 candidate_caption (为了增加训练效率，也可以选择得分最高的top_k个captions，那么下面的loss计算就是k个candidate caption的loss之和)
 3. if candidate_caption == good_caption： loss = 0
 4. else loss = max(0, 1 - (score(good_caption) - score(candidate_caption)))
 

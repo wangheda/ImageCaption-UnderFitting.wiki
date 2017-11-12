@@ -713,6 +713,8 @@ initlr=1.0, decay=0.6, 比没有 Highway 稍好一点儿
 
 ### semantic attention, use idf weighted attribute loss
 
+对比平均weighted的结果，可以提升1个千分点左右的ROUGE
+
 | epoch | Bleu_4 | CIDEr | METEOR | ROUGE_L |
 |:------|-------:|------:|-------:|--------:|
 | 201435 | 0.1997 | 0.3789 | 0.2524 | 0.4583 |

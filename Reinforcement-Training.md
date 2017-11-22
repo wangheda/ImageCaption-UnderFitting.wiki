@@ -12,6 +12,6 @@ cider的计算基于鹤达写的in graph的计算方法，具体代码在im2txt/
 使用方法与之前的finetune类似，需要以之前cross entropy训练好的模型基础上训练，可以参考这个脚本advanced-ss_att-finetune-with-decay-da-rl.sh，主要要加入rl_train（表示开启RL训练模式）和document_frequency_file（载入用于计算cider的document frequency）两个参数。这个脚本的设定里，没有finetune CNN， 学习率是随便设的，大概是0.01左右，可以调整。
 
 ## 一些注意事项
-1. 目前的版本只是跑通了，还有没有完全确定没有bug。。。。
-2. 在训练过程中，我感觉loss这个参数对于学习结果的好坏参考意义不大，我在tensorboard里加入了一个sample_reward和greedy_reward(一个batch 里的平均reward)，可能参考性更好，如果一直在提升，那么是比较好的；
-3. 另外这个reward（就是cider）的值比较奇怪，在100左右，我看咱们之前的cider结果是1.8多一些，这里区别是什么呢？
+1. 目前的版本只是跑通了，还没完全确定没有bug。。。。
+2. 在训练过程中，我感觉loss这个参数对于学习结果的好坏参考意义不大，我在summary里加入了sample_reward和greedy_reward(一个batch里的平均cider得分)，可能参考性更好，如果一直在提升，那么是比较好的；
+3. 另外这个reward（就是cider）的值比较奇怪，在100左右，我看咱们之前的cider结果是1.8多一些，这里区别是什么呢？ @鹤达

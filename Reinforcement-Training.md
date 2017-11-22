@@ -1,4 +1,4 @@
-本页主要介绍一下Reinforcement Training的使用方法。总体基于"Self-critical Sequence Training for Image Captioning" (https://arxiv.org/pdf/1612.00563.pdf)文章的方法，使用cider作为reward，进行policy gradient训练。 
+本页主要介绍一下Reinforcement Training的使用方法。总体基于文章"Self-critical Sequence Training for Image Captioning" 的方法，使用cider作为reward，进行policy gradient训练。 (https://arxiv.org/pdf/1612.00563.pdf)
 
 目前代码在rl_training分支。
 

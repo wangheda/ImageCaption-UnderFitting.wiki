@@ -4,5 +4,5 @@
 - 尝试Adam训练
  > limiao: 准备尝试使用Adam训练
 - 尝试不同学习率
- > limiao: 目前正在尝试两种0.1和0.01两种学习率，decay factor还是0.6
+ > limiao: 目前正在尝试两种0.1和0.01两种学习率，decay factor还是0.6。 仅仅从训练集上的cider score变化看，“好像”0.1的学习率好一点，这个结论还有待继续验证
 - 尝试加入Multi-Task loss

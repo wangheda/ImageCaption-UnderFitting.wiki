@@ -9,7 +9,9 @@
 | 5 | show_and_tell finetune\*\* | 840000 | 6.52121 | 0.61224 | 1.44411 | 0.37362 | 0.63947 |
 | 6 | show_and_tell advanced\*\*\* (Visual Attention, finetune with decay) | 580699 | 6.14249 | 0.68483 | 1.79038 | 0.40753 | 0.6829 |
 | 7 | show_and_tell advanced_da\*\*\* (Visual Attention, finetune with decay, data augmentation) | 640713 | 6.67553 | 0.69240 | 1.83234 | 0.41117 | 0.68795 |
+| 8 | show_and_tell advanced_da_rl\*\*\*\* (Visual Attention, finetune with decay, data augmentation, RL training) | 840423 | 6.53832 | 0.70151 | 1.88851 | 0.4071 | 0.69014 |
 
 \* 这是 ShowAndTellInGraphModel 的结果，finetune 时学习率调大到 0.001  
 \*\* 这是 ShowAndTellInGraphModel 的结果，finetune 时学习率接续训练时的学习率开始 decay  
 \*\*\*  从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6
+\*\*\*\* 基于上次提交最好的结果，使用RL训练，使用Adam优化，开始学习率为5e-5，每3个epoch decay一次，decay=0.8

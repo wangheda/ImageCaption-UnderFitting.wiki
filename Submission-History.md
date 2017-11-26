@@ -13,5 +13,5 @@
 
 \* 这是 ShowAndTellInGraphModel 的结果，finetune 时学习率调大到 0.001  
 \*\* 这是 ShowAndTellInGraphModel 的结果，finetune 时学习率接续训练时的学习率开始 decay  
-\*\*\*  从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6
+\*\*\*  从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6  
 \*\*\*\* 基于上次提交最好的结果，使用RL训练，使用Adam优化，开始学习率为5e-5，每3个epoch decay一次，decay=0.8

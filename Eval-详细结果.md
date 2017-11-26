@@ -438,6 +438,7 @@
 ### <a name="show_and_tell_advanced_model_attention_finetune_with_decay_da"></a> ShowAndTell Advanced (Visual Attention, finetune with decay, Data augmentation)
 
 从 105000 开始 finetune, 学习率接续训练时学习率继续 decay, initlr=1.0, decay=0.6
+
 | epoch | Bleu_4 | CIDEr | METEOR | ROUGE_L |
 |:------|-------:|------:|-------:|--------:|
 | 106424 | 0.1457 | 0.2059 | 0.2263 | 0.4159 |

@@ -3,6 +3,7 @@
  > limiao: 目前都是固定Image Model的
 - 尝试Adam训练
  > limiao: 目前Adam正在尝试1e-2,1e-3,1e-4,1e-5几种学习率，发现1e-2和1e-3都有问题
+
  > 配置1： init_lr= 1e-4, decay=0.6， 每8个epoch decay一次
 
 | epoch | Bleu_4 | CIDEr | METEOR | ROUGE_L |

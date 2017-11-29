@@ -68,7 +68,7 @@
  > limiao: 目前SGD正在尝试了两种0.1和0.01两种学习率，decay factor还是0.6。 仅仅从训练集上的cider score变化看，“好像”0.1的学习率好一点，这个结论还有待继续验证
 - 尝试加入Multi-Task loss
 
-- finetune Image Model SGD learning with decay lr=1.0 decay=0.66 从 600000 开始 RL
+## finetune Image Model SGD learning with decay lr=1.0 decay=0.66 从 600000 开始 RL
 
 | epoch | Bleu_4 | CIDEr | METEOR | ROUGE_L |
 |:------|-------:|------:|-------:|--------:|

@@ -1,4 +1,35 @@
-# 提交历史
+# B 集提交历史
+
+使用随机预测 voting
+
+| NO |  model  | 手动调权 | 自动调权 |
+| -------- |:--------|-------:|------:|
+| 1 | Visual Attention RL 1080k      | 20 | |
+| 2 | Visual Attention RL 840k       | 20 | |
+| 3 | Visual-Semantic Attention      | 16 | |
+| 4 | Stacked Visual Attention MC-RL | 20 | |
+| 5 | Stacked Visual Attention RL    | 20 | |
+| 6 | Stacked Visual Attention       | 16 | |
+| 7 | Localized Visual Attention     | 8 | |
+| 8 | Semantic Attention             | 8 | |
+
+第一次提交： 手工调权 20 20 16 20 20 16 8 8 
+第二次提交： 自动调权 
+
+开发集结果
+| NO       |  model  | BLEU_4 | CIDEr | METEOR | ROUGE_L | 
+| -------- |:--------|-------:|------:|-------:|--------:| 
+| 1 | 手工调权 voting | 0.60829 | 1.95772 | 0.41610 | 0.70414 |
+| 1 | 自动调权 voting |  |  |  | |
+
+B 集结果
+| NO       |  model  | score | BLEU_4 | CIDEr | METEOR | ROUGE_L | 
+| -------- |:--------|-------:|-------:|------:|-------:|--------:| 
+| 1 | 手工调权 voting |  |  |  |  |  |
+| 1 | 自动调权 voting |  |  |  |  |  |
+
+
+# A 集提交历史
 
 | NO       |  model  | step | score | BLEU_4 | CIDEr | METEOR | ROUGE_L | 
 | -------- |:--------|:-----:|------:|-------:|------:|-------:|--------:| 

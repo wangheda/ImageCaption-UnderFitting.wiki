@@ -12,4 +12,5 @@
   - [Eval 详细结果（Attention 相关模型）](https://github.com/wangheda/ImageCaption-xqx/wiki/Eval%E8%AF%A6%E7%BB%86%E7%BB%93%E6%9E%9C%EF%BC%88Attention%E7%9B%B8%E5%85%B3%E6%A8%A1%E5%9E%8B%EF%BC%89)
   - [Inference 超参数探索](https://github.com/wangheda/ImageCaption-xqx/wiki/Inference%E8%B6%85%E5%8F%82%E6%95%B0%E6%8E%A2%E7%B4%A2)
 - [提交记录](https://github.com/wangheda/ImageCaption-xqx/wiki/Submission-History)  
+  - [提交准备文件](https://github.com/wangheda/ImageCaption-xqx/wiki/%E5%87%86%E5%A4%87%E6%8F%90%E4%BA%A4%E7%9A%84%E6%B1%87%E6%80%BB%E9%A1%B5%E9%9D%A2)
 - [实验记录](https://github.com/wangheda/ImageCaption-xqx/wiki/Experiments)  

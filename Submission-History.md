@@ -4,31 +4,30 @@
 
 | NO |  model  | 手动调权 | 自动调权 |
 | -------- |:--------|-------:|------:|
-| 1 | Visual Attention RL 1080k      | 20 | |
-| 2 | Visual Attention RL 840k       | 20 | |
-| 3 | Visual-Semantic Attention      | 16 | |
-| 4 | Stacked Visual Attention MC-RL | 20 | |
-| 5 | Stacked Visual Attention RL    | 20 | |
-| 6 | Stacked Visual Attention       | 16 | |
-| 7 | Localized Visual Attention     | 8 | |
-| 8 | Semantic Attention             | 8 | |
+| 1 | Visual Attention RL 1080k      | 20 | 14 |
+| 2 | Visual Attention RL 840k       | 20 | 6 |
+| 3 | Visual-Semantic Attention      | 16 | 14 |
+| 4 | Stacked Visual Attention MC-RL | 20 | 20 |
+| 5 | Stacked Visual Attention RL    | 20 | 0 |
+| 6 | Stacked Visual Attention       | 16 | 4 |
+| 7 | Localized Visual Attention     | 8 | 4 |
+| 8 | Semantic Attention             | 8 | 2 |
 
 > 第一次提交： 手工调权 20 20 16 20 20 16 8 8   
-> 第二次提交： 自动调权 
+> 第二次提交： 自动调权 14 6 14 20 0 4 4 2
 
 - 开发集结果
 
 | NO       |  model  | BLEU_4 | CIDEr | METEOR | ROUGE_L | 
 | -------- |:--------|-------:|------:|-------:|--------:| 
 | 1 | 手工调权 voting | 0.60829 | 1.95772 | 0.41610 | 0.70414 |
-| 1 | 自动调权 voting |  |  |  | |
+| 2 | 自动调权 voting | 0.60836 | 1.96232 | 0.41654 | 0.70383 |
 
 - B 集结果
 
 | NO       |  model  | score | BLEU_4 | CIDEr | METEOR | ROUGE_L | 
 | -------- |:--------|-------:|-------:|------:|-------:|--------:| 
-| 1 | 手工调权 voting |  |  |  |  |  |
-| 1 | 自动调权 voting |  |  |  |  |  |
+| 1 | 最终结果 |  |  |  |  |  |
 
 
 # A 集提交历史
